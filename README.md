@@ -30,7 +30,7 @@
 ---
 
 ### 🌟 أبرز المشاريع
-* **[My Personal Portfolio](https://ahmed-elhadidy20.github.io/Resume-of-Ahmed-Al-Hadidi/)**
+* **[My Personal Portfolio](https://ahmed-portfolio-oty.pages.dev/)**
     * *الوصف:* معرض أعمالي الشخصي الذي يعكس مهاراتي في التصميم والبرمجة باستخدام Angular.
 
 ---
